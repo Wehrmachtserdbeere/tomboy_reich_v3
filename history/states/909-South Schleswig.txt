@@ -9,6 +9,7 @@ state = {
 		owner = CEU
 		add_core_of = CEU
 		add_core_of = GER
+		add_claim_by = DEN
 
 		victory_points = {
 			317 3  # Flensburg

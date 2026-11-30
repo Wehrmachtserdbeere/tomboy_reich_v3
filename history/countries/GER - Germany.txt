@@ -188,20 +188,22 @@ set_war_support = 0.3
 
 # Setup German Politics
 set_politics = {
-	ruling_party = fascism
+	ruling_party = democratic
 	last_election = "1928.3.20"
 	election_frequency = 48
 	elections_allowed = no
 }
 set_popularities = {
 	democratic = 55
-	fascism = 18
-	communism = 10
-	neutrality = 17
+	anti_anime_reactionism = 9
+	communism = 14
+	neutrality = 22
 }
 
 # Setup of National Spirits
 add_ideas = {
+	TBR_IDEA_COUNTRY_human_people
+
 	TBR_IDEA_TRADE_limited_trade
 	TBR_IDEA_MANPOWER_conscription
 	TBR_IDEA_ECONOMY_civilian_economy

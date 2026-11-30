@@ -5,7 +5,6 @@ state={
 	history={
 		owner = CEU
 		add_core_of = CEU
-		add_core_of = BLR
 		victory_points = {
 			11301 3
 		}

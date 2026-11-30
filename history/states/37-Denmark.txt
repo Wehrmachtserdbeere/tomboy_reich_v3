@@ -6,8 +6,8 @@ state = {
 	state_category = large_city
 
 	history = {
-		owner = ANI
-		add_core_of = ANI
+		owner = DEN
+		add_core_of = DEN
 		victory_points = {
 			6287 20 
 		}
@@ -23,19 +23,6 @@ state = {
 			6287 = {
 				naval_base = 8
 
-			}
-		}
-		1939.1.1 = {
-			buildings = {
-				infrastructure = 3
-				arms_factory = 2
-				industrial_complex = 3
-				dockyard = 2
-				air_base = 6
-				fuel_silo = 1
-				6287 = {
-					naval_base = 8
-				}
 			}
 		}
 	}

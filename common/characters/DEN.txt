@@ -1,0 +1,224 @@
+characters = {
+	
+	DEN_LEADER_FRITS_CLAUSEN = {
+		name = DEN_LEADER_FRITS_CLAUSEN_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = aa_nazism
+			traits = {
+				
+			}
+			desc = DEN_LEADER_FRITS_CLAUSEN_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	DEN_LEADER_WILFRED_PETERSEN = {
+		name = DEN_LEADER_WILFRED_PETERSEN_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = aa_nazism
+			traits = {
+				
+			}
+			desc = DEN_LEADER_WILFRED_PETERSEN_DESC
+		}
+
+		corps_commander = {
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				is_country_leader = no
+				DEN = {
+					OR = {
+						has_government = pro_anime_reactionism
+						has_government = anti_anime_reactionism
+						has_government = neutrality
+					}
+				}
+			}
+			desc = DEN_LEADER_WILFRED_PETERSEN_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	DEN_LEADER_AKSEL_LARSEN = {
+		name = DEN_LEADER_AKSEL_LARSEN_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = marxism
+			traits = {
+				
+			}
+			desc = DEN_LEADER_AKSEL_LARSEN_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	DEN_LEADER_THORVALD_STAUNING = {
+		name = DEN_LEADER_THORVALD_STAUNING_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = liberalism
+			traits = {
+				TBR_TRAIT_social_democrat
+			}
+			expire = 1942.5.3
+			desc = DEN_LEADER_THORVALD_STAUNING_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	DEN_LEADER_PETER_MUNCH = {
+		name = DEN_LEADER_PETER_MUNCH_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = liberalism
+			traits = {
+				TBR_TRAIT_social_democrat
+			}
+			desc = DEN_LEADER_PETER_MUNCH_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	DEN_LEADER_CHRISTIAN_X = {
+		name = DEN_LEADER_CHRISTIAN_X_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = monarchism
+			traits = {
+				
+			}
+			# Dies at this date, but this should be handled via on_action and an event.
+			# expire = 1947.4.20
+			desc = DEN_LEADER_CHRISTIAN_X_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	DEN_LEADER_FREDERIK_IX = {
+		name = DEN_LEADER_FREDERIK_IX_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = monarchism
+			traits = {
+				
+			}
+			desc = DEN_LEADER_FREDERIK_IX_DESC
+		}
+
+		field_marshal = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+
+			visible = {
+				is_country_leader = no
+				DEN = {
+					NOT = {
+						has_government = communism
+					}
+				}
+			}
+		}
+
+		can_be_captured = no
+	}
+
+	# Canute from Vinland Saga
+	DEN_LEADER_CANUTE = {
+		name = DEN_LEADER_CANUTE_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = pa_ultranationalism
+			traits = {
+				
+			}
+			desc = DEN_LEADER_CANUTE_DESC
+		}
+
+		field_marshal = {
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				DEN = {
+					has_government = pro_anime_reactionism
+				}
+			}
+		}
+
+		can_be_captured = no
+	}
+
+}
