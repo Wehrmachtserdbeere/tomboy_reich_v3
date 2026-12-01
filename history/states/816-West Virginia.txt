@@ -5,6 +5,7 @@ state={
 	history={
 		owner = ANI
 		add_core_of = ANI
+		add_core_of = NAT
 		buildings = {
 			industrial_complex = 2
 			infrastructure = 3

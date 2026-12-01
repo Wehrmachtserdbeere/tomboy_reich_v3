@@ -1,6 +1,6 @@
 import re
 
-output_path = "Loc_Orderer_Output.txt"
+output_path = "z_Custom_Scripts/Loc_Orderer_Output.txt"
 
 input_file = input("Please put the full path to the loc file you wish to have ordered:\n")
 

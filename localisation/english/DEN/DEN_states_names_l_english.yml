@@ -1,0 +1,84 @@
+﻿l_english:
+# ==================== Danish States ====================
+  DEN_STATE_37: "Sjælland" # Sjælland
+  DEN_STATE_911: "Fyn" # Fyn
+  DEN_STATE_912: "Sønderjylland" # Sønderjyllands
+  DEN_STATE_99: "Jylland" # Jylland
+  DEN_STATE_910: "Bornholm" # Bornholm
+  DEN_STATE_909: "Sydslesvig" # Sydslesvig
+  DEN_STATE_58: "Holsten" # Holsten
+
+# ==================== British States ====================
+  DEN_STATE_123: "Kornwall" # Cornwealas
+  DEN_STATE_127: "Sydsaksen" # Suðseaxe
+  DEN_STATE_125: "Østanglien" # Eastengle
+  DEN_STATE_126: "London" # Lunden
+  DEN_STATE_338: "Glostersamt" # Gleawceandscir
+  DEN_STATE_122: "Vælskland" # Wealas
+  DEN_STATE_128: "Vestmercien" # Westmyrcna
+  DEN_STATE_129: "Østmercien" # Eastmyrcna
+  DEN_STATE_132: "Lancasteramt" # Lancasterscir
+  DEN_STATE_130: "Jorvikland" # Eoforwicscir
+  DEN_STATE_931: "Kumbraland" # Cumbraland
+  DEN_STATE_131: "Nordhumberland" # Norðanhymbraland
+  DEN_STATE_121: "Løthland" # Loðene
+  DEN_STATE_133: "Klydedal" # Cludesdael
+  DEN_STATE_136: "Aberdeensamt" # Abirdenscir
+  DEN_STATE_120: "Skotlands Højland" # Scotta Heahland
+  DEN_STATE_119: "Uladland" # Uladstir
+  DEN_STATE_134: "Konachtland" # Connacht
+  DEN_STATE_113: "Lajland" # Laigin
+  DEN_STATE_135: "Mumland" # Mumu
+  DEN_STATE_933: "Hjaltland" # Hetland
+  DEN_STATE_337: "Færøerne" # Faeregeodir
+  DEN_STATE_100: "Island" # Island
+  DEN_STATE_101: "Grønland" # Grene-land
+
+# ==================== Norwegian States ====================
+  DEN_STATE_110: "Oslofjorden" # Oslofjord
+  DEN_STATE_142: "Vestlandet" # Vestlandet
+  DEN_STATE_143: "Trøndelag" # Trøndelag
+  DEN_STATE_144: "Nordland" # Nordland
+  DEN_STATE_920: "Opplandene" # Opplandene
+  DEN_STATE_921: "Telemark" # Telemark
+  DEN_STATE_922: "Agder" # Agder
+  DEN_STATE_923: "Helgeland" # Helgeland
+  DEN_STATE_924: "Troms" # Troms
+  DEN_STATE_925: "Finnmark" # Finnmark
+  DEN_STATE_914: "Jan Mayen" # Jan Mayen
+
+# ==================== Swedish States ====================
+  DEN_STATE_38: "Gævleborg" # Gävleborg
+  DEN_STATE_138: "Skåne" # Skåne
+  DEN_STATE_139: "Småland" # Småland
+  DEN_STATE_140: "Vestergötland" # Västergötland
+  DEN_STATE_141: "Sødermanland" # Södermanland
+  DEN_STATE_666: "Norrbotten" # Norrbotten
+  DEN_STATE_913: "Østergötland" # Östergötland
+  DEN_STATE_915: "Bohuslæn" # Bohuslän
+  DEN_STATE_916: "Dalarna" # Dalarna
+  DEN_STATE_917: "Jæmtland" # Jämtland
+  DEN_STATE_918: "Vesterbotten" # Västerbotten
+  DEN_STATE_919: "Værmland" # Värmland
+
+# ==================== Finnish States ====================
+  DEN_STATE_111: "Nyland" # Uusimaa
+  DEN_STATE_145: "Åland" # Åland
+  DEN_STATE_146: "Karelen" # Karjala
+  DEN_STATE_147: "Salla" # Salla
+  DEN_STATE_148: "Lapland" # Lappi
+  DEN_STATE_149: "Østerbotten" # Vaasa
+  DEN_STATE_150: "Kuopio" # Kuopio
+  DEN_STATE_926: "Åbo" # Turku
+  DEN_STATE_927: "Tavastland" # Häme
+  DEN_STATE_928: "Kymmenedalen" # Kymi
+  DEN_STATE_929: "Uleåborg" # Oulu
+  DEN_STATE_930: "Sankt Michel" # Mikkeli
+
+# ==================== Karelian States ====================
+  DEN_STATE_722: "Petjengaland" # Petsamo
+  DEN_STATE_213: "Murmanland" # Murmansk
+  DEN_STATE_215: "Onegland" # Onega
+  DEN_STATE_216: "Olonetsland" # Olonets
+  DEN_STATE_879: "Kargoborg" # Kargopol
+  DEN_STATE_214: "Ærkeengelsborg" # Arkhangelsk

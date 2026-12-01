@@ -8,6 +8,7 @@ state={
 	history={
 		owner = ANI
 		add_core_of = ANI
+		add_core_of = NAT
 		buildings = {
 			infrastructure = 2
 			13047 = {

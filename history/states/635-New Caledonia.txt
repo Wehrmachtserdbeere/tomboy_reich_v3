@@ -11,6 +11,8 @@ state = {
 
 		owner = ANI
 		add_core_of = ANI
+		add_claim_by = FRA
+		add_claim_by = LOL
 
 		victory_points = {
 			4268 1 # Noumea 

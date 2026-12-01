@@ -7,6 +7,8 @@ state = {
 
 		owner = ANI
 		add_core_of = ANI
+		add_claim_by = ENG
+		add_claim_by = OJO
 
 		buildings = {
 			infrastructure = 1
