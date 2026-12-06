@@ -10,14 +10,55 @@ When the user refers to the game installation or the mod without specifying a pa
 
 ## 2. User Terminology and Slang
 
-The user may use shorthand, informal terminology, or slang when providing instructions. Interpret these terms according to the definitions below.
+The user may use shorthand, informal terminology, or slang when providing instructions. Interpret these terms according to the definitions below. These definitions take precedence over ordinary interpretations when the context is Hearts of Iron IV modding.
+
+### 2.1. General Modding Terminology
 
 - **TAG:** A country's three-character Hearts of Iron IV country tag, such as `SOV`, `GER`, or `USA`.
 - **TAG's states:** States whose applicable historical `owner` is the specified TAG. For example, "Get all vanilla SOV states" means searching the vanilla game's `history/states/` directory for state files whose applicable historical configuration contains `owner = SOV`.
-- **TAG cores:** States containing an applicable `add_core_of = TAG` entry.
-- **TAG claims:** States containing an applicable `add_claim_by = TAG` entry, where supported by the relevant file structure.
+- **TAG cores / TAG-cored states:** States containing an applicable `add_core_of = TAG` entry.
+- **TAG claims / TAG-claimed states:** States containing an applicable `add_claim_by = TAG` entry, where supported by the relevant file structure.
+- **Vanilla:** Content belonging to the base, unmodified Hearts of Iron IV game installation, rather than content introduced by the user's mod or another mod. When relevant, distinguish base-game content from DLC content.
+- **State:** A territorial administrative unit in Hearts of Iron IV, generally represented by an individual file in `history/states/`.
+- **Province:** An individual map territory belonging to a state. Provinces are distinct from states and are generally identified by numerical province IDs.
+- **Country:** A nation represented in-game by a country TAG. Do not assume that a country and its TAG are interchangeable with a state or territory.
 
 Do not confuse ownership, cores, and claims. They are distinct concepts.
+
+### 2.2. Political and Narrative Terminology
+
+- **Path:** A distinct political, ideological, historical, or narrative direction a country can follow during a game. A path generally represents a particular regime, leader, ideology, political movement, or alternate historical outcome.
+  - Examples include the Taboritsky path in *The New Order: Last Days of Europe (TNO)*, the O9A/Atomwaffen path in *The Fire Rises (TFR)*, and the L'État Irréel path in *Red Flood*.
+  - A path may have its own political identity, narrative, leaders, events, decisions, national spirits, focus-tree branches, or other associated content.
+  - A path does not necessarily correspond to one specific focus-tree branch. Its implementation may involve several interconnected game systems.
+  - Unless otherwise specified, references to a path concern its overall political and narrative concept, not an assumption that every possible mechanic or piece of content must be implemented.
+- **Subpath:** A more specific variation or outcome within a broader path. Subpaths may represent different leaders, ideological interpretations, political factions, or possible endings.
+- **Route:** Generally synonymous with path. Use the surrounding context to determine whether the user means a complete political/narrative direction or a more specific sequence of gameplay choices.
+- **Ending:** The eventual political, territorial, ideological, or narrative outcome of a path. An ending is not necessarily a complete path in itself.
+- **Branch:** A distinct section of a focus tree or another branching gameplay structure. Do not automatically treat a branch as a complete path.
+- **Path content:** Content associated with a particular path. This may include focuses, events, decisions, national spirits, leaders, ideas, characters, scripted effects, localization, and other relevant material. Do not assume that all these elements are requested whenever the user mentions a path.
+
+### 2.3. Instruction and Intent Terminology
+
+- **Conceptualize / Conceptualizing:** Develop ideas, possibilities, themes, identities, or potential designs surrounding the requested subject. This is a brainstorming and design task, not an implementation task.
+  - For example, "Conceptualize a monarchist Russian path" means proposing possible political identities, leaders, ideologies, narrative themes, and potential outcomes.
+  - It does NOT authorize creating files, writing scripts, adding focuses, implementing events, or otherwise modifying the mod.
+- **Brainstorm:** Generate and explore multiple possible ideas. Do not treat proposed ideas as approved decisions or implementation instructions.
+- **Design:** Define how a proposed concept should work. This may involve outlining mechanics, structures, content, and interactions, but does not authorize implementation unless explicitly requested.
+- **Develop / Expand:** Elaborate on an existing concept or piece of content. Determine from context whether the user wants conceptual development or actual implementation. If unclear, ask.
+- **Implement / Add / Create:** Produce or introduce the requested content in the mod. These terms generally authorize file creation or modification within the scope of the request.
+- **Review / Analyze / Inspect:** Examine existing content and report findings. These terms do not authorize modifications.
+- **Verify / Check:** Confirm whether something is present, correct, or functioning according to the specified criteria. Do not modify content merely to make it pass verification.
+- **List / Find / Identify:** Retrieve and present the requested information. These terms do not authorize modifications.
+
+### 2.4. Ambiguity and Scope
+
+- A request to conceptualize, brainstorm, or discuss something must be treated as a request for ideas and analysis only.
+- Proposed concepts must not be treated as approved modding decisions.
+- A request to design something does not automatically authorize implementing it.
+- Do not interpret references to existing paths in other mods as requests to reproduce or implement those paths. They may simply serve as examples or inspiration.
+- When the user's intended scope is unclear, ask for clarification before making consequential assumptions or modifying files.
+- Do not expand the scope of an implementation request beyond what the user actually authorized.
 
 ## 3. State File Interpretation
 
