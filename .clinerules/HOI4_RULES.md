@@ -86,6 +86,18 @@ When examining Hearts of Iron IV state history files:
 - After modifying files, verify the changes by reading the resulting files.
 - Report the exact files modified, the changes made, and any verification failures.
 
+### Preservation and Structural Editing
+
+- When modifying existing files, preserve all unrelated content.
+- Do not remove, rewrite, or relocate comments unless explicitly requested or strictly necessary for the requested change.
+- Distinguish active game configuration from commented-out examples or historical notes.
+- When moving configuration entries, preserve the relative order of unrelated entries.
+- Do not perform broad text replacements when a targeted structural modification is more appropriate.
+- Remove duplicate active entries only when they are redundant with the requested final configuration. Report such removals.
+- After modifications, compare the resulting files against their original versions. Explain every category of change.
+- Verify the actual configuration structure, not merely the presence or absence of matching text strings.
+- Never claim that unrelated content was preserved without checking the before-and-after differences.
+
 ## 5. General Working Guidelines
 
 - Prefer bulk-processing scripts over repetitive individual file operations when practical.
@@ -101,3 +113,11 @@ When working with files containing references to "Natsuki" or the country tag "N
 
 - Treat existing references to Natsuki as important project content.
 - Do not remove, rename, overwrite, or otherwise alter those references unless explicitly instructed by the user.
+
+## 7. External Modding References
+
+- Use installed HOI4 modding skills and their reference documents as technical guidance.
+- Prefer verified conventions in the active mod over generic examples when the two differ.
+- Prefer the installed vanilla game files and documentation for version-specific facts.
+- Do not blindly copy example code. Adapt it to the mod's existing structure, naming conventions, and requirements.
+- In case of conflict, these project-specific rules take precedence over generic modding guidance, unless the user explicitly instructs otherwise.

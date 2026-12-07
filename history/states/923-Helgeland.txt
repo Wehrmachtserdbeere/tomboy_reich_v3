@@ -11,9 +11,8 @@ state = {
 	}
 
 	history = {
-		owner = ANI
-		add_core_of = ANI
-		add_core_of = ANI
+		owner = NOR
+		add_core_of = NOR
 		
 		victory_points = {
 			3048 1

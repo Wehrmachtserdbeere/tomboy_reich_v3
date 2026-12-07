@@ -9,12 +9,12 @@ state = {
 	
 
 	history = {
+		owner = NOR
+		add_core_of = NOR
 		victory_points = {
 			9296 3 
 		}
 		
-		owner = ANI
-		add_core_of = ANI
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1

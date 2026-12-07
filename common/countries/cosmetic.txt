@@ -22,3 +22,8 @@ DEN_NSE = {
 	color = rgb { 175 175 175 }
 	color_ui = rgb { 175 175 175 }
 }
+
+NOR_AGA = {
+	color = rgb { 111  71  71 }
+	color_ui = rgb { 111  71  71 }
+}
