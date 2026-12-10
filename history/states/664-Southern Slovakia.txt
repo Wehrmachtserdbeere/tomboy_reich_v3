@@ -33,12 +33,6 @@ state = {
 		# This should isntead be reclaimable through Hungarian focuses with ww
 		
 
-		1939.3.14 = {
-			owner = ANI
-			controller = ANI
-			remove_claim_by = HUN
-			add_core_of = ANI
-		}
 	}
 	
 	provinces = {

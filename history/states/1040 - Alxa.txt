@@ -22,12 +22,6 @@ state={
 			infrastructure = 1
 		}
 
-		1936.1.1 = {
-		}
-
-		1938.10.25 = {
-		}
-
 	}
 
 	local_supplies = 0.0 

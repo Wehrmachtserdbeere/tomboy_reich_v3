@@ -34,10 +34,6 @@ state = {
 		add_core_of = ANI
 		add_core_of = ANI
 
-		1936.6.1 = {
-			owner = ANI
-			controller = ANI
-		}
 	}
 
 	provinces = {

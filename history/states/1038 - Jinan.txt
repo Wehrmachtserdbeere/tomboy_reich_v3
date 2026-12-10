@@ -15,9 +15,6 @@ state = {
 		add_core_of = ANI
 		add_core_of = ANI
 
-		1936.1.1 = {
-		}
-
 		victory_points = {
 			1069 5 # Jinan
 		}
@@ -32,10 +29,6 @@ state = {
 			air_base = 3
 		}
 
-		1938.10.25 = {
-			owner = ANI
-			controller = ANI
-		}
 	}
 
 	provinces = {

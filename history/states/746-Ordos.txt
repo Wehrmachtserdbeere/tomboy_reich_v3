@@ -27,16 +27,6 @@ state={
 			infrastructure = 1
 		}
 
-		1938.10.25 = {
-			controller = ANI
-		}
-		
-		1939.1.1 = {
-			
-			owner = ANI
-			controller = ANI
-
-		}
 	}
 	manpower=500000
 

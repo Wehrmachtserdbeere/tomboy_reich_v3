@@ -19,10 +19,6 @@ state={
 			infrastructure = 1
 		}
 
-		1938.9.30 = {
-			owner = ANI
-			controller = ANI
-		}
 	}
 
 	local_supplies=0.0 

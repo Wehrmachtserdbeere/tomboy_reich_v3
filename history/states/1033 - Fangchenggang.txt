@@ -10,8 +10,6 @@ state = {
 	history = {
 		owner = ANI
 		add_core_of = ANI
-		1936.1.1 = {
-		}
 		add_core_of = ANI
 		add_core_of = ANI
 
@@ -29,17 +27,6 @@ state = {
 			10004 1 # Fangchenggang
 		}
 
-		1938.10.25 = {
-			
-			remove_core_of = GXC
-			owner = ANI
-			
-			JAP = {
-				set_province_controller = 1018
-				set_province_controller = 4023
-				set_province_controller = 10004
-			} 			
-		}
 	}
 
 	provinces = {

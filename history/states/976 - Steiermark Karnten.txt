@@ -34,11 +34,6 @@ state = {
 			11612 2
 		}
 
-		1938.3.12 = {
-			owner = ANI
-			controller = ANI
-			add_core_of = ANI
-		}
 	}
 
 	provinces = {

@@ -25,23 +25,6 @@ state = {
 			1367 1 # Guanghan
 		}
 
-		1936.1.1 = {
-		}
-
-		1938.10.25 = {
-			owner = ANI
-			controller = ANI
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 2
-				infrastructure = 3
-				arms_factory = 1
-
-			}
-		}
-
 	}
 
 	provinces = {

@@ -37,11 +37,6 @@ state={
 		add_core_of = ANI
 		add_core_of = ANI
 		add_claim_by = ERI
-		1936.6.1 = {
-			owner = ANI
-			controller = ANI
-
-		}
 
 	}
 

@@ -14,13 +14,6 @@ state = {
 		owner = ANI
 		add_core_of = ANI
 		add_core_of = ANI
-		1936.1.1 = {
-		}
-
-		1938.10.25 = {
-			owner = ANI
-			controller = ANI
-		}
 
 		victory_points = {
 			7301 1 # Xian

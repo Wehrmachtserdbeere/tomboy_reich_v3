@@ -1,0 +1,108 @@
+characters = {
+	
+	NOR_LEADER_JOHAN_NYGAARDSVOLD = {
+		name = NOR_LEADER_JOHAN_NYGAARDSVOLD_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = free_conservatism
+			traits = {
+				
+			}
+			desc = NOR_LEADER_JOHAN_NYGAARDSVOLD_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	NOR_LEADER_VIDKUN_QUISLING = {
+		name = NOR_LEADER_VIDKUN_QUISLING_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = aa_nazism
+			traits = {
+				
+			}
+			desc = NOR_LEADER_VIDKUN_QUISLING_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	NOR_LEADER_ADAM_EGEDE_NISSEN = {
+		name = NOR_LEADER_ADAM_EGEDE_NISSEN_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = marxism
+			traits = {
+				
+			}
+			desc = NOR_LEADER_ADAM_EGEDE_NISSEN_DESC
+		}
+
+		can_be_captured = no
+	}
+
+	NOR_LEADER_HAAKON_VII = {
+		name = NOR_LEADER_HAAKON_VII_NAME
+		gender = male
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = monarchism
+			traits = {
+				
+			}
+			desc = NOR_LEADER_HAAKON_VII_DESC
+		}
+	}
+
+	# Asuna Watase from "Children Who Chase Lost Voices", also
+	# known as "Journey to Agartha"
+	NOR_LEADER_ASUNA_WATASE = {
+		name = NOR_LEADER_ASUNA_WATASE_NAME
+		gender = female
+
+		portraits = {
+			civilian = {
+				large = "tbd"
+			}
+		}
+
+		country_leader = {
+			ideology = pa_accelerationism # Quick, we must find Agartha!
+			traits = {
+				
+			}
+			desc = NOR_LEADER_ASUNA_WATASE_DESC
+		}
+
+		can_be_captured = no
+	}
+
+}

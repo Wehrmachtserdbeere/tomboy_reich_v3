@@ -20,17 +20,10 @@ state={
 			4190 3 # Shijiazhuang
 		}
 
-		1936.1.1 = {
-		}
-		
 		buildings = {
 			infrastructure = 2
 		}
 
-		1938.10.25 = {
-			owner = ANI
-			controller = ANI
-		}
 	}
 
 	provinces={

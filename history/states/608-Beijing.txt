@@ -12,9 +12,6 @@ state={
 		add_core_of = ANI
 		add_core_of = ANI
 
-		1936.1.1 = {
-		}
-
 		buildings = {
 			infrastructure = 3 #was: 5
 			industrial_complex = 2
@@ -46,10 +43,6 @@ state={
 			12026 1 # Baoding
 		}
 
-		1938.10.25 = {
-			owner = ANI
-			controller = ANI
-		}
 	}
 
 	provinces={

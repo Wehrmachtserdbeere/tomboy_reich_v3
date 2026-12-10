@@ -11,9 +11,6 @@ state = {
 		add_core_of = ANI
 		add_core_of = ANI
 
-		1936.1.1 = {
-		}
-
 		victory_points = {
 			8049 3 # Yanan
 		}
@@ -36,15 +33,6 @@ state = {
 				bunker = 2
 			}
 
-		}
-
-		1938.10.25 = {
-			owner = ANI
-			controller = ANI
-			add_victory_points = {
-				province = 8049
-				value = 2
-			}	
 		}
 
 	}

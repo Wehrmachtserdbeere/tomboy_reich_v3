@@ -1,0 +1,33 @@
+# ============================================================
+# tomboy_reich_v3 — Hearts of Iron IV mod repository
+# Mod content (common/, events/, gfx/, history/, interface/,
+# localisation/, map/, descriptor.mod, z_WIP_Images/) is always
+# tracked on purpose and must never be ignored by this file.
+# ============================================================
+
+# --- Operating system junk ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# --- Editor / IDE files (user-specific, not part of the mod) ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+.vscode_stuffs/
+
+# --- Runtime artifacts HOI4 may generate inside a mod folder ---
+error.log
+exception.txt
+exceptions.txt
+*.dmp
+
+# --- Temporary / backup files ---
+*.bak
+*.tmp
+*.old
